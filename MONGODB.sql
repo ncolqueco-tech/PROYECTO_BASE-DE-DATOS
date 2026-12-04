@@ -1,6 +1,6 @@
 
 use rilakkuma_transporte;
-
+///CREATE COLECCIÓN CLIENTE
 db.createCollection("clientes", {
   validator: {
     $jsonSchema: {
